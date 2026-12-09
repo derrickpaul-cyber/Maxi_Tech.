@@ -23,3 +23,9 @@
 - You can then add/edit phones (with photos and release dates), switch stock on/off, and see Orders and Visitors.
 
 Notes: the publishable key in config.js is meant to be public; the database rules (supabase-setup.sql) are what protect your data. Customers' orders are saved in the Orders tab and also sent to WhatsApp.
+
+## E. Link preview in WhatsApp (do this after your site is live)
+1. Upload `og-image.jpg` to the repository too (same level as index.html).
+2. Open `index.html` and replace BOTH `https://YOUR-USERNAME.github.io/YOUR-REPO/` addresses (og:url and og:image) with your real site link. Keep the `og-image.jpg` ending on the image line.
+3. Commit. Then paste your link in a WhatsApp chat to check the preview.
+WhatsApp remembers old previews, so if you tested before fixing, add `?v=2` to the end of the link to see the new one.
